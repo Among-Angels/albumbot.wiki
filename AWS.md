@@ -1,4 +1,10 @@
-# 使用サービス一覧
+# AWS
+
+## ログイン
+
+https://354383961477.signin.aws.amazon.com/console
+
+## 使用サービス一覧
 - CloudFormation(IaCのサービス。いずれTerraformで書いてみたい)
 - ECS(Dockerコンテナオーケストレーションサービス。コンテナ実行環境をEC2かAWSマネージドなFargateかで選択できる。今回はFargateを使用)
 - ECR(Dockerコンテナイメージのリポジトリ。AWS版DockerHubみたいなやつ)
